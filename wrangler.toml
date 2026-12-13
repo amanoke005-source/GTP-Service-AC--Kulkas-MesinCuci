@@ -1,0 +1,6 @@
+name = "gtp-service-ac--kulkas-mesincuci"
+main = "worker.js"
+compatibility_date = "2026-12-08"
+
+[assets]
+directory = "."
