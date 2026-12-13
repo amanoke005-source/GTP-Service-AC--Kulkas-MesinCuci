@@ -2,7 +2,7 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const origin = url.origin;
-    const pathname = url.pathname;
+    let pathname = url.pathname;
 
     // 1. /robots.txt otomatis mengikuti domain yang dibuka
     if (pathname === "/robots.txt") {
@@ -31,11 +31,10 @@ export default {
         { path: "/", priority: "1.0", changefreq: "daily" },
         { path: "/service-ac-sunter/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kodamar/", priority: "0.8", changefreq: "weekly" },
-        { path: "/service-ac-pasir-putih-ancol/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-cempaka-mas/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kelapa-gading/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kemayoran/", priority: "0.8", changefreq: "weekly" },
-        { path: "/layanan-ac-ancol/", priority: "0.8", changefreq: "weekly" },
+        { path: "/service-ac-ancol/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-area-sekitar/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-apartemen/", priority: "0.8", changefreq: "weekly" }
       ];
@@ -65,12 +64,19 @@ ${items}
       });
     }
 
-    // 3. Halaman dan file statis (index.html, folder layanan, foto, dll.)
-    if (env && env.ASSETS) {
+    // 3. Arahkan path folder tanpa trailing slash ke path ber-slash agar folder index.html terbaca konsisten
+    if (!pathname.includes(".") && !pathname.endsWith("/")) {
+      const redirectUrl = new URL(url.toString());
+      redirectUrl.pathname = pathname + "/";
+      return Response.redirect(redirectUrl.toString(), 301);
+    }
+
+    // 4. Layani halaman dan file statis langsung dari ASSETS Worker
+    if (env && typeof env.ASSETS?.fetch === "function") {
       return env.ASSETS.fetch(request);
     }
 
-    return fetch(request);
+    return new Response("Asset binding not configured", { status: 500 });
   }
 };
 
