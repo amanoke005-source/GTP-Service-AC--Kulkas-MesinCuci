@@ -31,7 +31,6 @@ export default {
         { path: "/", priority: "1.0", changefreq: "daily" },
         { path: "/service-ac-sunter/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kodamar/", priority: "0.8", changefreq: "weekly" },
-        { path: "/service-ac-pasir-putih-ancol/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-cempaka-mas/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kelapa-gading/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kemayoran/", priority: "0.8", changefreq: "weekly" },
@@ -67,6 +66,14 @@ ${items}
 
     // 3. Halaman dan file statis (index.html, folder layanan, foto, dll.)
     if (env && env.ASSETS) {
+      if (pathname !== "/" && pathname.endsWith("/")) {
+        const indexUrl = new URL(request.url);
+        indexUrl.pathname = `${pathname}index.html`;
+        const indexRes = await env.ASSETS.fetch(new Request(indexUrl.toString(), request));
+        if (indexRes && indexRes.status !== 404) {
+          return indexRes;
+        }
+      }
       return env.ASSETS.fetch(request);
     }
 
