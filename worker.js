@@ -66,23 +66,10 @@ ${items}
 
     // 3. Halaman dan file statis (index.html, folder layanan, foto, dll.)
     if (env && env.ASSETS) {
-      if (pathname !== "/" && pathname.endsWith("/")) {
-        const indexUrl = new URL(request.url);
-        indexUrl.pathname = `${pathname}index.html`;
-        const indexRes = await env.ASSETS.fetch(new Request(indexUrl.toString(), request));
-        if (indexRes && indexRes.status !== 404) {
-          return indexRes;
-        }
-      }
       return env.ASSETS.fetch(request);
     }
 
-    return new Response("Not Found", {
-      status: 404,
-      headers: {
-        "Content-Type": "text/plain; charset=utf-8"
-      }
-    });
+    return fetch(request);
   }
 };
 
