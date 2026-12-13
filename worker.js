@@ -35,7 +35,7 @@ export default {
         { path: "/service-ac-cempaka-mas/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kelapa-gading/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kemayoran/", priority: "0.8", changefreq: "weekly" },
-        { path: "/layanan-ac-ancol/", priority: "0.8", changefreq: "weekly" },
+        { path: "/service-ac-ancol/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-area-sekitar/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-apartemen/", priority: "0.8", changefreq: "weekly" }
       ];
@@ -70,7 +70,12 @@ ${items}
       return env.ASSETS.fetch(request);
     }
 
-    return fetch(request);
+    return new Response("Not Found", {
+      status: 404,
+      headers: {
+        "Content-Type": "text/plain; charset=utf-8"
+      }
+    });
   }
 };
 
