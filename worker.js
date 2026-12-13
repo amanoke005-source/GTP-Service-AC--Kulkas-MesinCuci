@@ -28,7 +28,14 @@ export default {
       const today = new Date().toISOString().split("T")[0];
 
       const routes = [
-        { path: "/", priority: "1.0", changefreq: "daily" }
+        { path: "/", priority: "1.0", changefreq: "daily" },
+        { path: "/service-ac-sunter/", priority: "0.8", changefreq: "weekly" },
+        { path: "/service-ac-kodamar/", priority: "0.8", changefreq: "weekly" },
+        { path: "/service-ac-pasir-putih-ancol/", priority: "0.8", changefreq: "weekly" },
+        { path: "/service-ac-cempaka-mas/", priority: "0.8", changefreq: "weekly" },
+        { path: "/service-ac-kelapa-gading/", priority: "0.8", changefreq: "weekly" },
+        { path: "/service-ac-kemayoran/", priority: "0.8", changefreq: "weekly" },
+        { path: "/layanan-ac-ancol/", priority: "0.8", changefreq: "weekly" }
       ];
 
       const items = routes
@@ -56,7 +63,7 @@ ${items}
       });
     }
 
-    // 3. Halaman dan file statis (index.html, foto, dll.)
+    // 3. Halaman dan file statis (index.html, folder layanan, foto, dll.)
     if (env && env.ASSETS) {
       return env.ASSETS.fetch(request);
     }
