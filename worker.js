@@ -31,10 +31,11 @@ export default {
         { path: "/", priority: "1.0", changefreq: "daily" },
         { path: "/service-ac-sunter/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kodamar/", priority: "0.8", changefreq: "weekly" },
+        { path: "/service-ac-pasir-putih-ancol/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-cempaka-mas/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kelapa-gading/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-kemayoran/", priority: "0.8", changefreq: "weekly" },
-        { path: "/service-ac-ancol/", priority: "0.8", changefreq: "weekly" },
+        { path: "/layanan-ac-ancol/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-area-sekitar/", priority: "0.8", changefreq: "weekly" },
         { path: "/service-ac-apartemen/", priority: "0.8", changefreq: "weekly" }
       ];
