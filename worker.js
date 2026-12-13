@@ -69,7 +69,7 @@ ${items}
       return env.ASSETS.fetch(request);
     }
 
-    return new Response("Not found", { status: 404 });
+    return fetch(request);
   }
 };
 
