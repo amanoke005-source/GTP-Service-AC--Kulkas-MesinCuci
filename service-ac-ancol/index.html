@@ -1,110 +1,199 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Service AC Ancol, Pasir Putih Ancol &amp; Marina Ancol | GTP Service</title>
-  <meta name="description" content="Layanan panggilan service AC Ancol termasuk kawasan Pasir Putih Ancol dan Marina Ancol untuk rumah tinggal, ruko, dan usaha. Cuci AC, freon, kulkas, dan mesin cuci." />
-  <link rel="canonical" href="https://gtp-serviceac.biz.id/service-ac-ancol/" />
+  <title>Service AC Ancol, Pasir Putih Ancol &amp; Marina Ancol - GTP Service</title>
+  <meta name="description" content="GTP Service melayani panggilan service AC Ancol termasuk kawasan perumahan Pasir Putih Ancol, Marina Ancol, dan sekitarnya untuk rumah tinggal, ruko, serta tempat usaha." />
   <style>
+    :root {
+      --bg: #0b1320;
+      --card: #111c2e;
+      --text: #eef4ff;
+      --muted: #b8c7de;
+      --accent: #22a7f0;
+      --border: rgba(255,255,255,0.12);
+    }
+    * { box-sizing: border-box; }
     body {
-      font-family: Arial, sans-serif;
-      line-height: 1.65;
       margin: 0;
-      color: #27272a;
-      background: #e4e4e7;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .topbar {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(11,19,32,0.92);
+      font-weight: 700;
     }
     .container {
-      max-width: 820px;
-      margin: 20px auto;
-      padding: 28px 22px;
-      background: #f5f3ee;
-      border: 1px solid #d4d4d8;
-      border-radius: 12px;
-    }
-    h1 {
-      font-size: 1.7rem;
-      line-height: 1.3;
-      color: #18181b;
-      margin-top: 8px;
-    }
-    h2 {
-      font-size: 1.2rem;
-      color: #18181b;
-      margin-top: 24px;
-    }
-    .foto-box {
-      margin: 18px 0;
-      background: #e7e5e4;
-      border: 1px solid #d6d3d1;
-      border-radius: 10px;
-      padding: 10px;
-      text-align: center;
-    }
-    .foto-box img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 8px;
-      display: block;
+      max-width: 760px;
       margin: 0 auto;
+      padding: 28px 20px 100px;
+    }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 14px; }
+    h2 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 10px; }
+    p { color: var(--muted); margin: 0 0 18px; }
+    p strong { color: var(--text); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn-primary { background: var(--accent); color: #06131f; }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .slider-wrap { position: relative; margin-bottom: 24px; }
+    .slider {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      gap: 12px;
+      border-radius: 14px;
+      scrollbar-width: none;
+    }
+    .slider::-webkit-scrollbar { display: none; }
+    .slider img {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      scroll-snap-align: start;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      display: block;
     }
     .caption {
-      font-size: 0.9rem;
-      color: #52525b;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
       margin-top: 8px;
     }
-    .cta {
-      display: inline-block;
-      margin-top: 16px;
-      padding: 12px 20px;
-      background: #0369a1;
-      color: #f8fafc;
-      text-decoration: none;
-      border-radius: 8px;
-      font-weight: bold;
+    .slider-controls {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 10px;
     }
-    .nav-links {
+    .slider-btn {
+      flex: 1;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .info-box {
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+    }
+    .area-links {
       margin-top: 28px;
       padding-top: 18px;
-      border-top: 1px solid #d4d4d8;
+      border-top: 1px solid var(--border);
+    }
+    .area-links-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .area-links-grid a {
+      color: var(--accent);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border);
       font-size: 0.95rem;
     }
-    .nav-links a {
-      color: #0369a1;
-      margin-right: 14px;
-      display: inline-block;
-      margin-bottom: 6px;
+    .wa-float {
+      position: fixed;
+      right: 16px;
+      bottom: 16px;
+      width: 58px;
+      height: 58px;
+      border-radius: 999px;
+      background: #25d366;
+      color: #ffffff;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.38);
+      z-index: 999;
+    }
+    .wa-float svg {
+      width: 32px;
+      height: 32px;
+      display: block;
     }
   </style>
 </head>
 <body>
+  <header class="topbar">GTP Service AC</header>
   <main class="container">
-    <p><a href="https://gtp-serviceac.biz.id/">← Kembali ke Halaman Utama GTP Service</a></p>
     <h1>Service AC Ancol, Pasir Putih Ancol &amp; Marina Ancol</h1>
+    <p>GTP Service melayani panggilan <strong>service AC Ancol</strong> termasuk kawasan perumahan <strong>Pasir Putih Ancol, Marina Ancol,</strong> dan sekitarnya untuk rumah tinggal, ruko, serta tempat usaha. Pembersihan dan pengecekan rutin membantu menjaga kinerja pendinginan tetap optimal.</p>
 
-    <p>GTP Service melayani panggilan <strong>service AC Ancol</strong> termasuk kawasan perumahan <strong>Pasir Putih Ancol</strong>, <strong>Marina Ancol</strong>, dan sekitarnya untuk rumah tinggal, ruko, serta tempat usaha. Pembersihan dan pengecekan rutin membantu menjaga kinerja pendinginan tetap optimal.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#jadwal">Lihat Info Layanan &amp; Jadwal</a>
+      <a class="btn btn-secondary" href="/">Kembali ke Beranda</a>
+    </div>
 
-    <div class="foto-box">
-      <img src="/foto/hero-2.jpg" alt="Teknisi GTP Service melakukan perawatan AC di area Ancol" onerror="this.style.display='none';" />
+    <div class="slider-wrap">
+      <div class="slider" id="gtpSlider">
+        <img src="../foto/hero-1.jpg" alt="Teknisi GTP Service AC Ancol 1" />
+        <img src="../foto/hero-2.jpg" alt="Teknisi GTP Service AC Ancol 2" />
+        <img src="../foto/gal-1.jpg" alt="Dokumentasi perawatan dan pengecekan unit AC 1" />
+        <img src="../foto/gal-2.jpg" alt="Dokumentasi perawatan dan pengecekan unit AC 2" />
+        <img src="../foto/gal-3.jpg" alt="Dokumentasi perawatan dan pengecekan unit AC 3" />
+        <img src="../foto/gal-4.jpg" alt="Dokumentasi perawatan dan pengecekan unit AC 4" />
+      </div>
       <div class="caption">Dokumentasi perawatan dan pengecekan unit AC oleh tim GTP Service.</div>
+      <div class="slider-controls">
+        <button class="slider-btn" type="button" onclick="geserSlide(-1)">← Geser Kiri</button>
+        <button class="slider-btn" type="button" onclick="geserSlide(1)">Geser Kanan →</button>
+      </div>
     </div>
 
-    <h2>Perawatan AC, Kulkas &amp; Mesin Cuci</h2>
-    <p>Meliputi cuci AC rutin, pengecekan kebocoran atau masalah kurang dingin, penambahan/pengisian freon sesuai kondisi unit, serta perbaikan <strong>kulkas</strong> dan <strong>mesin cuci</strong> di wilayah Ancol, Pasir Putih Ancol, dan Marina Ancol.</p>
+    <section class="info-box">
+      <h2>Perawatan AC, Kulkas &amp; Mesin Cuci</h2>
+      <p style="margin-bottom:0;">Meliputi cuci AC rutin, pengecekan kebocoran atau masalah kurang dingin, penambahan/pengisian freon sesuai kondisi unit, serta perbaikan <strong>kulkas</strong> dan <strong>mesin cuci</strong> di wilayah Ancol, Pasir Putih Ancol, dan Marina Ancol.</p>
+    </section>
 
-    <h2>Jadwal Kunjungan Area Ancol</h2>
-    <p>Silakan kirimkan jenis unit, keluhan singkat, dan alamat di sekitar Ancol, Pasir Putih Ancol, atau Marina Ancol melalui WhatsApp agar jadwal kunjungan dapat disesuaikan.</p>
+    <section class="info-box" id="jadwal">
+      <h2>Jadwal Kunjungan Area Ancol</h2>
+      <p>Silakan kirimkan jenis unit, keluhan singkat, dan alamat di sekitar Ancol, Pasir Putih Ancol, atau Marina Ancol melalui WhatsApp agar jadwal kunjungan dapat disesuaikan.</p>
+      <a class="btn btn-primary" href="https://wa.me/6285714696790?text=Halo%20GTP%20Service%2C%20saya%20butuh%20service%20AC%20Ancol" target="_blank" rel="noopener">Hubungi WhatsApp GTP Service</a>
+    </section>
 
-    <a class="cta" href="https://wa.me/6285714696790?text=Halo%20GTP%20Service%2C%20saya%20butuh%20service%20AC%20di%20area%20Ancol." target="_blank" rel="noopener">Hubungi WhatsApp GTP Service</a>
-
-    <div class="nav-links">
-      <strong>Halaman Layanan Lainnya:</strong><br />
-      <a href="https://gtp-serviceac.biz.id/service-ac-sunter/">Service AC Sunter</a>
-      <a href="https://gtp-serviceac.biz.id/service-ac-kemayoran/">Service AC Kemayoran</a>
-      <a href="https://gtp-serviceac.biz.id/service-ac-cempaka-mas/">Service AC Cempaka Mas</a>
-      <a href="https://gtp-serviceac.biz.id/service-ac-area-sekitar/">Service AC Area Sekitar</a>
-      <a href="https://gtp-serviceac.biz.id/service-ac-apartemen/">Tukang Service AC Panggilan Apartemen</a>
-    </div>
+    <nav class="area-links" aria-label="Halaman Layanan Lainnya">
+      <strong>Halaman Layanan Lainnya:</strong>
+      <div class="area-links-grid">
+        <a href="/service-ac-sunter/">Service AC Sunter</a>
+        <a href="/service-ac-area-kemayoran/">Service AC Kemayoran</a>
+        <a href="/service-ac-cempaka-mas/">Service AC Cempaka Mas</a>
+        <a href="/service-ac-area-sekitar/">Service AC Area Sekitar</a>
+        <a href="/service-ac-apartemen/">Tukang Service AC Panggilan Apartemen</a>
+      </div>
+    </nav>
   </main>
-</body>
-</html>
+
+  <a class="wa-float" href="https://wa.me/6285714696790?text=Halo%20GTP%20Service%2C%20saya%20butuh%20service%20AC%20Ancol" target="_blank" rel="noopener" aria-label="Chat WhatsApp 0857-1469-6790">
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.62 3 15.53c0 2.45.73 4.83 2.11 6.86L3.75 29l6.87-1.78A13.26 13.26 0 0 0 16 28.06c7.18 0 13-5.62 13-12.53C29 8.62 23.18 3 16 3zm0 22
