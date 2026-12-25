@@ -2,9 +2,9 @@ export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const origin = url.origin;
-    let pathname = url.pathname;
+    const pathname = url.pathname;
 
-    // 1. /robots.txt otomatis mengikuti domain yang dibuka
+    // 1. /robots.txt
     if (pathname === "/robots.txt") {
       const robotsText = [
         "User-agent: *",
@@ -23,7 +23,7 @@ export default {
       });
     }
 
-    // 2. /sitemap.xml otomatis mengikuti domain yang dibuka sesuai 9 folder layanan
+    // 2. /sitemap.xml
     if (pathname === "/sitemap.xml") {
       const today = new Date().toISOString().split("T")[0];
       const routes = [
@@ -65,29 +65,25 @@ export default {
       });
     }
 
-    // 3. Arahkan path folder tanpa trailing slash ke path ber-slash (301)
+    // 3. Pengalihan sementara Kemayoran agar tidak 404
+    if (pathname === "/service-ac-kemayoran" || pathname === "/service-ac-kemayoran/") {
+      return Response.redirect(`${origin}/service-ac-area-kemayoran/`, 302);
+    }
+
+    // 4. Arahkan folder tanpa slash ke slash
     const lastSegment = pathname.split("/").pop() || "";
-    const isFile = lastSegment.includes(".");
-    if (!isFile && !pathname.endsWith("/")) {
+    if (!lastSegment.includes(".") && !pathname.endsWith("/")) {
       const redirectUrl = new URL(url.toString());
       redirectUrl.pathname = pathname + "/";
       return Response.redirect(redirectUrl.toString(), 301);
     }
 
-    // 4. Layani halaman dan file statis dari ASSETS Worker + fallback index.html folder
+    // 5. Layani aset statis
     if (env && typeof env.ASSETS?.fetch === "function") {
-      const res = await env.ASSETS.fetch(request);
-      if (res.status !== 404) return res;
-
-      if (pathname.endsWith("/")) {
-        const indexUrl = new URL(pathname + "index.html", origin);
-        const indexRes = await env.ASSETS.fetch(new Request(indexUrl.toString(), request));
-        if (indexRes.status !== 404) return indexRes;
-      }
-
-      return res;
+      return env.ASSETS.fetch(request);
     }
 
     return new Response("Not Found", { status: 404 });
   },
 };
+ 
