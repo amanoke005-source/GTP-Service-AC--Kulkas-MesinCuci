@@ -1,109 +1,191 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tukang Service AC Panggilan Apartemen: MOI, TKC, Mediterania &amp; Lainnya | GTP</title>
-  <meta name="description" content="Tukang service AC panggilan apartemen untuk cuci AC, freon, kulkas, dan mesin cuci. Melayani MOI, Paladian Park, Gading Resort, TKC, Green Lake, Sunter Park View, Ancol Marina, The Mansion Ancol, Springhill, Mediterania, Gading Nias, Mediterania Lagoon, Rusun Kemayoran, Maple Park, Sunter Icon, Sherwood, The Mansion at Kemayoran, dan Grand Cempaka." />
-  <link rel="canonical" href="https://gtp-serviceac.biz.id/service-ac-apartemen/" />
+  <title>Tukang Service AC Panggilan Apartemen - GTP Service</title>
+  <meta name="description" content="GTP Service melayani tukang service AC panggilan apartemen untuk unit hunian maupun perbaikan perangkat pendukung seperti kulkas dan mesin cuci." />
   <style>
+    :root {
+      --bg: #0b1320;
+      --card: #111c2e;
+      --text: #eef4ff;
+      --muted: #b8c7de;
+      --accent: #22a7f0;
+      --border: rgba(255,255,255,0.12);
+    }
+    * { box-sizing: border-box; }
     body {
-      font-family: Arial, sans-serif;
-      line-height: 1.65;
       margin: 0;
-      color: #27272a;
-      background: #e4e4e7;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .topbar {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(11,19,32,0.92);
+      font-weight: 700;
     }
     .container {
-      max-width: 820px;
-      margin: 20px auto;
-      padding: 28px 22px;
-      background: #f5f3ee;
-      border: 1px solid #d4d4d8;
-      border-radius: 12px;
-    }
-    h1 {
-      font-size: 1.7rem;
-      line-height: 1.3;
-      color: #18181b;
-      margin-top: 8px;
-    }
-    h2 {
-      font-size: 1.2rem;
-      color: #18181b;
-      margin-top: 24px;
-    }
-    .foto-box {
-      margin: 18px 0;
-      background: #e7e5e4;
-      border: 1px solid #d6d3d1;
-      border-radius: 10px;
-      padding: 10px;
-      text-align: center;
-    }
-    .foto-box img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 8px;
-      display: block;
+      max-width: 760px;
       margin: 0 auto;
+      padding: 28px 20px 110px;
     }
-    .caption {
-      font-size: 0.9rem;
-      color: #52525b;
-      margin-top: 8px;
-    }
-    .cta {
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 14px; }
+    h2 { font-size: 1.35rem; line-height: 1.3; margin: 28px 0 10px; }
+    p { color: var(--muted); margin: 0 0 18px; }
+    p strong { color: var(--text); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .btn {
       display: inline-block;
-      margin-top: 16px;
-      padding: 12px 20px;
-      background: #0369a1;
-      color: #f8fafc;
+      padding: 12px 18px;
+      border-radius: 10px;
       text-decoration: none;
-      border-radius: 8px;
-      font-weight: bold;
+      font-weight: 600;
     }
-    .nav-links {
+    .btn-primary { background: var(--accent); color: #06131f; }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .slider-wrap { position: relative; margin-bottom: 24px; }
+    .slider {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      gap: 12px;
+      border-radius: 14px;
+      scrollbar-width: none;
+    }
+    .slider::-webkit-scrollbar { display: none; }
+    .slider img {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      scroll-snap-align: start;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .slider-controls {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .slider-btn {
+      flex: 1;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .info-box {
+      margin-top: 20px;
+      padding: 20px;
+      border-radius: 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+    }
+    .area-links {
       margin-top: 28px;
       padding-top: 18px;
-      border-top: 1px solid #d4d4d8;
+      border-top: 1px solid var(--border);
+    }
+    .area-links-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .area-links-grid a {
+      color: var(--accent);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--border);
       font-size: 0.95rem;
     }
-    .nav-links a {
-      color: #0369a1;
-      margin-right: 14px;
-      display: inline-block;
-      margin-bottom: 6px;
+    .wa-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      background: #25d366;
+      color: #072112;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 13px 18px;
+      border-radius: 999px;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+      z-index: 999;
     }
   </style>
 </head>
 <body>
+  <header class="topbar">GTP Service AC</header>
   <main class="container">
-    <p><a href="https://gtp-serviceac.biz.id/">← Kembali ke Halaman Utama GTP Service</a></p>
     <h1>Tukang Service AC Panggilan Apartemen</h1>
-
     <p>Penanganan unit di hunian apartemen membutuhkan ketelitian agar area dalam ruangan tetap bersih dan tidak mengganggu kenyamanan sekitar. GTP Service melayani <strong>tukang service AC panggilan apartemen</strong> untuk unit hunian maupun perbaikan perangkat pendukung seperti <strong>kulkas</strong> dan <strong>mesin cuci</strong>.</p>
 
-    <div class="foto-box">
-      <img src="/foto/hero-2.jpg" alt="Teknisi GTP Service memeriksa unit AC di lapangan" onerror="this.style.display='none';" />
-      <div class="caption">Pengecekan teknis unit AC di lapangan oleh teknisi GTP Service.</div>
+    <div class="actions">
+      <a class="btn btn-primary" href="#jadwal">Lihat Info Layanan &amp; Jadwal</a>
+      <a class="btn btn-secondary" href="/">Kembali ke Beranda</a>
     </div>
 
-    <h2>Apartemen &amp; Hunian Vertikal yang Dilayani</h2>
-    <p>Daftar apartemen dan kawasan hunian yang tercantum dalam layanan ini meliputi <strong>MOI</strong>, <strong>Paladian Park</strong>, <strong>Gading Resort</strong>, <strong>Taman Kemayoran Condominium (TKC)</strong>, <strong>Green Lake</strong>, <strong>Sunter Park View</strong>, <strong>Ancol Marina</strong>, <strong>The Mansion Ancol</strong>, <strong>Springhill</strong>, <strong>Mediterania</strong>, <strong>Gading Nias</strong>, <strong>Mediterania Lagoon</strong>, <strong>Rusun Kemayoran</strong>, <strong>Maple Park</strong>, <strong>Sunter Icon</strong>, <strong>Sherwood</strong>, <strong>The Mansion at Kemayoran</strong>, dan <strong>Grand Cempaka</strong>.</p>
-
-    <h2>Ketentuan Kunjungan Apartemen &amp; Penjadwalan</h2>
-    <p>Karena setiap apartemen memiliki aturan akses masuk, jam operasional, atau perizinan tamu/teknisi tersendiri, harap informasikan nama apartemen, tower/unit, serta jam luang Anda melalui WhatsApp. Jadwal kunjungan akan disesuaikan dengan rute area terdekat agar tetap tepat waktu.</p>
-
-    <a class="cta" href="https://wa.me/6285714696790?text=Halo%20GTP%20Service%2C%20saya%20butuh%20tukang%20service%20AC%20panggilan%20apartemen." target="_blank" rel="noopener">Hubungi WhatsApp GTP Service</a>
-
-    <div class="nav-links">
-      <strong>Halaman Wilayah Lainnya:</strong><br />
-      <a href="https://gtp-serviceac.biz.id/service-ac-kemayoran/">Service AC Kemayoran</a>
-      <a href="https://gtp-serviceac.biz.id/service-ac-kelapa-gading/">Service AC Kelapa Gading</a>
-      <a href="https://gtp-serviceac.biz.id/service-ac-ancol/">Service AC Ancol</a>
-      <a href="https://gtp-serviceac.biz.id/service-ac-area-sekitar/">Service AC Area Sekitar</a>
+    <div class="slider-wrap">
+      <div class="slider" id="gtpSlider">
+        <img src="../foto/hero-1.jpg" alt="Teknisi GTP Service AC Apartemen 1" />
+        <img src="../foto/hero-2.jpg" alt="Teknisi GTP Service AC Apartemen 2" />
+        <img src="../foto/gal-1.jpg" alt="Dokumentasi Service AC 1" />
+        <img src="../foto/gal-2.jpg" alt="Dokumentasi Service AC 2" />
+        <img src="../foto/gal-3.jpg" alt="Dokumentasi Service AC 3" />
+        <img src="../foto/gal-4.jpg" alt="Dokumentasi Service AC 4" />
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" type="button" onclick="geserSlide(-1)">← Geser Kiri</button>
+        <button class="slider-btn" type="button" onclick="geserSlide(1)">Geser Kanan →</button>
+      </div>
     </div>
+
+    <section class="info-box">
+      <h2 style="margin-top:0;">Apartemen &amp; Hunian Vertikal yang Dilayani</h2>
+      <p style="margin-bottom:0;">Daftar apartemen dan kawasan hunian yang tercantum dalam layanan ini meliputi <strong>MOI, Paladian Park, Gading Resort, Taman Kemayoran Condominium (TKC), Green Lake, Sunter Park View, Ancol Marina, The Mansion Ancol, Springhill, Mediterania, Gading Nias, Mediterania Lagoon, Rusun Kemayoran, Maple Park, Sunter Icon, Sherwood, The Mansion at Kemayoran,</strong> dan <strong>Grand Cempaka.</strong></p>
+    </section>
+
+    <section class="info-box" id="jadwal">
+      <h2 style="margin-top:0;">Ketentuan Kunjungan Apartemen &amp; Penjadwalan</h2>
+      <p>Karena setiap apartemen memiliki aturan akses masuk, jam operasional, atau perizinan tamu/teknisi tersendiri, harap informasikan nama apartemen, tower/unit, serta jam luang Anda melalui WhatsApp. Jadwal kunjungan akan disesuaikan dengan rute area terdekat agar tetap tepat waktu.</p>
+      <a class="btn btn-primary" href="https://wa.me/6285714696790?text=Halo%20GTP%20Service%2C%20saya%20butuh%20service%20AC%20apartemen" target="_blank" rel="noopener">Hubungi WhatsApp GTP Service</a>
+    </section>
+
+    <nav class="area-links" aria-label="Halaman Wilayah Lainnya">
+      <strong>Halaman Wilayah Lainnya:</strong>
+      <div class="area-links-grid">
+        <a href="/service-ac-area-kemayoran/">Service AC Kemayoran</a>
+        <a href="/service-ac-kelapa-gading/">Service AC Kelapa Gading</a>
+        <a href="/service-ac-ancol/">Service AC Ancol</a>
+        <a href="/service-ac-area-sekitar/">Service AC Area Sekitar</a>
+      </div>
+    </nav>
   </main>
+
+  <a class="wa-float" href="https://wa.me/6285714696790?text=Halo%20GTP%20Service%2C%20saya%20butuh%20service%20AC%20apartemen" target="_blank" rel="noopener">WhatsApp 0857-1469-6790</a>
+
+  <script>
+    function geserSlide(arah) {
+      const el = document.getElementById("gtpSlider");
+      if (!el) return;
+      el.scrollBy({ left: arah * el.clientWidth, behavior: "smooth" });
+    }
+  </script>
 </body>
 </html>
