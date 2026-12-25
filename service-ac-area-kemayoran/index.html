@@ -3,228 +3,289 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Service AC Kemayoran &amp; Sekitarnya | GTP Service</title>
-  <meta
-    name="description"
-    content="Jasa service AC Kemayoran dan sekitarnya oleh GTP Service. Cuci AC, bongkar pasang, isi/tambah freon, dan perbaikan AC rumah, ruko, serta kantor dengan jadwal tepat waktu."
-  />
+  <title>Service AC Kemayoran | Springhill, The Mansion, TKC, Mediterania Lagoon &amp; Rusun Mitra - GTP Service</title>
+  <meta name="description" content="GTP Service melayani cuci AC, cek bocor, isi freon, bongkar pasang AC, serta servis kulkas dan mesin cuci di Kemayoran: Springhill, Apartemen The Mansion, TKC, Mediterania Lagoon, dan Rumah Susun Mitra Kemayoran. WA 085714696790." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://gtp-serviceac.biz.id/service-ac-area-kemayoran/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Service AC Kemayoran &amp; Sekitarnya | GTP Service" />
+  <meta property="og:description" content="Layanan panggilan AC, kulkas, dan mesin cuci area Springhill, The Mansion, TKC, Mediterania Lagoon, dan Rumah Susun Mitra Kemayoran." />
+  <meta property="og:url" content="https://gtp-serviceac.biz.id/service-ac-area-kemayoran/" />
+  <meta property="og:image" content="https://gtp-serviceac.biz.id/foto/hero-1.jpg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "GTP Service - Kemayoran",
+    "url": "https://gtp-serviceac.biz.id/service-ac-area-kemayoran/",
+    "telephone": "+6285714696790",
+    "priceRange": "$$",
+    "areaServed": [
+      "Kemayoran, Jakarta Pusat",
+      "Springhill Kemayoran",
+      "Apartemen The Mansion Kemayoran",
+      "TKC Kemayoran",
+      "Mediterania Lagoon Residences",
+      "Rumah Susun Mitra Kemayoran"
+    ],
+    "serviceType": [
+      "Cuci AC",
+      "Cek Kebocoran & Isi Freon AC",
+      "Bongkar Pasang AC",
+      "Service Kulkas",
+      "Service Mesin Cuci"
+    ]
+  }
+  </script>
+
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #cbd5e1;
-      --accent: #38bdf8;
-      --accent-dark: #0284c7;
+      --bg: #0b1220;
+      --surface: #111b2e;
+      --surface-2: #16233b;
+      --text: #eef4ff;
+      --muted: #b6c4dc;
+      --accent: #22b8cf;
+      --accent-2: #15aabf;
+      --wa: #25d366;
       --border: rgba(255, 255, 255, 0.12);
     }
-
-    * {
-      box-sizing: border-box;
-    }
-
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
     }
-
-    header {
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 18, 32, 0.92);
+      backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
-      background: rgba(15, 23, 42, 0.9);
-      padding: 16px 20px;
-    }
-
-    .container {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    .brand {
-      font-weight: 700;
-      font-size: 1.1rem;
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    .hero {
-      padding: 36px 0 28px;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-      align-items: center;
-    }
-
-    @media (min-width: 768px) {
-      .hero-grid {
-        grid-template-columns: 1.1fr 0.9fr;
-      }
-    }
-
-    h1 {
-      margin: 0 0 12px;
-      font-size: 2rem;
-      line-height: 1.25;
-    }
-
-    p {
-      margin: 0 0 14px;
-      color: var(--muted);
-    }
-
-    .hero-img {
-      width: 100%;
-      height: 260px;
-      object-fit: cover;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      display: block;
-    }
-
-    .btn-group {
+      padding: 14px 18px;
       display: flex;
-      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
       gap: 12px;
-      margin-top: 18px;
     }
-
+    .brand { font-weight: 700; letter-spacing: 0.2px; }
+    .nav-links { display: flex; gap: 14px; font-size: 0.92rem; color: var(--muted); flex-wrap: wrap; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 96px; }
+    .hero h1 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); line-height: 1.15; margin: 0 0 14px; }
+    .hero p { color: var(--muted); font-size: 1.04rem; margin: 0 0 22px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
     .btn {
-      display: inline-block;
-      padding: 12px 18px;
-      border-radius: 8px;
-      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 20px;
+      border-radius: 10px;
       font-weight: 600;
-      font-size: 0.95rem;
-    }
-
-    .btn-primary {
-      background-color: var(--accent);
-      color: #082f49;
-    }
-
-    .btn-primary:hover {
-      background-color: var(--accent-dark);
-      color: #ffffff;
-    }
-
-    .btn-secondary {
       border: 1px solid var(--border);
+    }
+    .btn-primary { background: var(--accent); color: #06131c; border-color: transparent; }
+    .btn-secondary { background: var(--surface); color: var(--text); }
+    .slider-box {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      margin-bottom: 28px;
+    }
+    .slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
+    .slides::-webkit-scrollbar { display: none; }
+    .slide { min-width: 100%; scroll-snap-align: start; aspect-ratio: 16 / 10; }
+    .slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .slider-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      background: var(--surface-2);
+      gap: 10px;
+    }
+    .slider-btn {
+      background: var(--bg);
       color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 14px;
+      cursor: pointer;
+      font-weight: 600;
     }
-
-    section {
-      padding: 20px 0 36px;
+    .dots { display: flex; gap: 7px; flex-wrap: wrap; }
+    .dot {
+      width: 10px; height: 10px; border-radius: 999px;
+      border: 0; background: rgba(255,255,255,0.28); cursor: pointer; padding: 0;
     }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-    }
-
-    @media (min-width: 768px) {
-      .grid-2 {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
+    .dot.active { background: var(--accent); }
     .card {
-      background-color: var(--card);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 10px; font-size: 1.32rem; }
+    h3 { margin: 14px 0 6px; font-size: 1.06rem; color: #dce8ff; }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 7px; }
+    .grid-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+    .area-item {
+      background: var(--surface-2);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 20px;
+      padding: 15px;
     }
-
-    h2 {
-      margin: 0 0 12px;
-      font-size: 1.3rem;
+    .area-item strong { display: block; margin-bottom: 6px; color: #ffffff; }
+    .area-item p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .wa-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 50;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--wa);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42);
     }
-
-    ul {
-      margin: 0;
-      padding-left: 20px;
-      color: var(--muted);
-    }
-
-    li {
-      margin-bottom: 6px;
-    }
-
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 24px 0;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
+    .wa-float svg { width: 32px; height: 32px; fill: currentColor; }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <a class="brand" href="/">GTP Service AC</a>
-    </div>
+  <header class="topbar">
+    <a class="brand" href="/">GTP Service AC</a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="/">Beranda</a>
+      <a href="/service-ac-ancol/">Ancol</a>
+      <a href="/service-ac-apartemen/">Apartemen</a>
+      <a href="/service-ac-area-sekitar/">Area Sekitar</a>
+    </nav>
   </header>
 
-  <main>
-    <div class="container">
-      <div class="hero">
-        <div class="hero-grid">
-          <div>
-            <h1>Service AC Kemayoran &amp; Area Terdekat</h1>
-            <p>
-              Layanan perawatan dan perbaikan AC untuk rumah, kos, ruko, dan kantor di wilayah
-              <strong>Kemayoran</strong> serta area sekitar yang terjangkau agar jadwal kunjungan tetap rapi dan tepat waktu.
-            </p>
-            <div class="btn-group">
-              <a class="btn btn-primary" href="/service-ac-area-sekitar/">Lihat Info Layanan &amp; Jadwal</a>
-              <a class="btn btn-secondary" href="/">Kembali ke Beranda</a>
-            </div>
-          </div>
-          <div>
-            <img
-              class="hero-img"
-              src="/foto/hero-2.jpg"
-              alt="Dokumentasi pekerjaan service AC oleh GTP Service"
-            />
-          </div>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Service AC Kemayoran &amp; Area Sekitar</h1>
+      <p>
+        Layanan panggilan perawatan, cuci AC, cek kebocoran, isi freon, bongkar pasang AC, serta perbaikan kulkas dan mesin cuci untuk hunian, apartemen, rusun, ruko, dan kantor di <strong>Kemayoran</strong>. Jadwal kunjungan ditata rapi agar teknisi datang tepat waktu tanpa antre panjang.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#layanan-jadwal">Lihat Info Layanan &amp; Jadwal</a>
+        <a class="btn btn-secondary" href="/">Kembali ke Beranda</a>
+      </div>
+    </section>
+
+    <section class="slider-box" aria-label="Galeri dokumentasi teknisi GTP Service">
+      <div class="slides" id="slides">
+        <div class="slide"><img src="../foto/hero-1.jpg" alt="Teknisi GTP Service melakukan pengecekan unit AC di Kemayoran" /></div>
+        <div class="slide"><img src="../foto/hero-2.jpg" alt="Perawatan dan pembersihan AC panggilan GTP Service" /></div>
+        <div class="slide"><img src="../foto/gal-1.jpg" alt="Dokumentasi servis AC unit indoor dan outdoor" /></div>
+        <div class="slide"><img src="../foto/gal-2.jpg" alt="Pengecekan tekanan freon dan kelistrikan AC" /></div>
+        <div class="slide"><img src="../foto/gal-3.jpg" alt="Pemasangan dan bongkar pasang AC rapi" /></div>
+        <div class="slide"><img src="../foto/gal-4.jpg" alt="Perawatan AC apartemen dan hunian sekitar Kemayoran" /></div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" type="button" id="prevBtn">Sebelumnya</button>
+        <div class="dots" id="dots" aria-label="Pilih foto"></div>
+        <button class="slider-btn" type="button" id="nextBtn">Berikutnya</button>
+      </div>
+    </section>
+
+    <section class="card" id="layanan-jadwal">
+      <h2>Cakupan SEO Lokal Kemayoran &amp; Titik Hunian Utama</h2>
+      <p style="color: var(--muted); margin-top: 0;">
+        Setiap tipe bangunan di Kemayoran punya karakteristik instalasi yang berbeda—mulai dari jalur pipa sempit di tower apartemen, akses servis rusun, hingga unit kapasitas besar di kawasan klaster dan perkantoran.
+      </p>
+      <div class="grid-areas">
+        <div class="area-item">
+          <strong>Kawasan Springhill Kemayoran</strong>
+          <p>Cuci AC berkala, pencucian steam/filter, cek talang pembuangan, serta bongkar pasang unit split untuk hunian klaster, townhouse, dan area komersial di sekitar Springhill.</p>
+        </div>
+        <div class="area-item">
+          <strong>Apartemen The Mansion Kemayoran</strong>
+          <p>Penanganan AC unit hunian di The Mansion dengan perhatian pada kebersihan area interior, pencegahan netes air indoor, pengecekan thermistor/PCB, dan penyesuaian jadwal akses gedung.</p>
+        </div>
+        <div class="area-item">
+          <strong>Area TKC (Kemayoran)</strong>
+          <p>Perawatan rutin AC kamar tidur dan ruang keluarga, pembersihan evaporator, pengecekan kebocoran freon R32/R410A, serta servis kulkas &amp; mesin cuci untuk penghuni TKC.</p>
+        </div>
+        <div class="area-item">
+          <strong>Mediterania Lagoon Residences</strong>
+          <p>Solusi AC kurang dingin, bau apek, atau suara kompresor kasar di Mediterania Lagoon, termasuk pengecekan jalur drainase dan penggantian kapasitor/sparepart sesuai kebutuhan.</p>
+        </div>
+        <div class="area-item">
+          <strong>Rumah Susun Mitra Kemayoran</strong>
+          <p>Layanan servis AC, kulkas, dan mesin cuci ekonomis dan terukur untuk unit di Rumah Susun Mitra Kemayoran—cocok untuk perawatan berkala agar tagihan listrik tetap terkendali.</p>
         </div>
       </div>
+    </section>
 
-      <section>
-        <div class="grid-2">
-          <div class="card">
-            <h2>Layanan Utama di Kemayoran</h2>
-            <ul>
-              <li>Cuci AC rutin untuk menjaga hembusan udara tetap dingin dan bersih</li>
-              <li>Pengecekan AC tidak dingin, bocor air, atau berisik</li>
-              <li>Bongkar pasang serta pemindahan unit AC</li>
-              <li>Pemeriksaan tekanan dan pengisian/penambahan freon sesuai kebutuhan unit</li>
-            </ul>
-          </div>
+    <section class="card">
+      <h2>Jenis Layanan &amp; Jadwal Kunjungan</h2>
+      <ul>
+        <li><strong>Cuci AC Rutin &amp; Overhaul:</strong> Membersihkan debu evaporator, blower, dan kondensor agar hembusan kembali dingin dan aliran udara lancar.</li>
+        <li><strong>Cek Bocor &amp; Isi Freon:</strong> Deteksi titik kebocoran pipa/nepel sebelum pengisian ulang freon agar tidak berulang.</li>
+        <li><strong>Bongkar Pasang &amp; Relokasi AC:</strong> Pemindahan unit antar ruangan, antar tower, atau pindah rumah di sekitar Kemayoran dengan perapian jalur pipa.</li>
+        <li><strong>Service Kulkas &amp; Mesin Cuci:</strong> Penanganan kulkas tidak dingin, bunga es menumpuk, serta mesin cuci tidak berputar/menguras.</li>
+        <li><strong>Jadwal Kunjungan:</strong> Tersedia slot pagi, siang, dan sore (menyesuaikan antrean rute Kemayoran &amp; antrean izin masuk apartemen/rusun).</li>
+      </ul>
+    </section>
 
-          <div class="card">
-            <h2>Cakupan Sekitar Kemayoran</h2>
-            <ul>
-              <li>Kawasan permukiman, perumahan, dan apartemen di Kemayoran</li>
-              <li>Area berdekatan seperti Cempaka Mas, Sunter, dan sekitarnya</li>
-              <li>Jadwal kunjungan terarah demi ketepatan waktu di lapangan</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-    </div>
+    <section class="card">
+      <h2>FAQ Singkat Service AC Kemayoran</h2>
+      <h3>Apakah teknisi bisa masuk ke apartemen seperti The Mansion dan Mediterania Lagoon?</h3>
+      <p style="color: var(--muted); margin: 0 0 10px;">Bisa. Informasikan nama tower, lantai, serta prosedur izin masuk/loading barang saat booking WA agar jadwal teknisi selaras dengan aturan pengelola.</p>
+      <h3>Kapan AC di Rumah Susun Mitra Kemayoran atau TKC perlu dicuci?</h3>
+      <p style="color: var(--muted); margin: 0;">Idealnya setiap 2–3 bulan untuk pemakaian intensif, atau lebih cepat bila AC mulai meneteskan air, kurang dingin, atau berbau lembap.</p>
+    </section>
   </main>
 
-  <footer>
-    <div class="container">
-      <p>GTP Service &bull; Layanan AC di Kemayoran dan area terdekat (gtp-serviceac.biz.id).</p>
-    </div>
-  </footer>
+  <a class="wa-float" href="https://wa.me/6285714696790?text=Halo%20GTP%20Service%2C%20saya%20butuh%20layanan%20AC%2FKulkas%2FMesin%20Cuci%20di%20Kemayoran%20(Springhill%2FThe%20Mansion%2FTKC%2FMediterania%20Lagoon%2FRusun%20Mitra)." target="_blank" rel="noopener" aria-label="Chat WhatsApp GTP Service">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.51L3 29l6.69-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.56 18.42c-.32.9-1.86 1.72-2.56 1.82-.68.1-1.54.14-2.48-.16-.57-.18-1.31-.43-2.26-.84-3.98-1.72-6.58-5.74-6.78-6-.2-.26-1.62-2.16-1.62-4.12 0-1.96 1.02-2.92 1.38-3.32.36-.4.8-.5 1.06-.5h.76c.24 0 .56-.09.88.67.32.78 1.1 2.68 1.2 2.88.1.2.16.44.03.7-.13.26-.2.44-.4.68-.2.24-.42.54-.6.72-.2.2-.4.42-.17.82.22.4 1 1.65 2.14 2.67 1.47 1.31 2.71 1.72 3.11 1.92.4.2.64.16.88-.1.24-.26 1.02-1.18 1.3-1.58.28-.4.56-.34.94-.2.38.14 2.42 1.14 2.84 1.35.42.2.7.3.8.46.1.16.1.94-.22 1.84z"/>
+    </svg>
+  </a>
+
+  <script>
+    (function () {
+      const slides = document.getElementById("slides");
+      const dotsWrap = document.getElementById("dots");
+      const total = slides.children.length;
+      let index = 0;
+
+      for (let i = 0; i < total; i++) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "dot" + (i === 0 ? " active" : "");
+        b.setAttribute("aria-label", "Foto " + (i + 1));
+        b.addEventListener("click", () => goTo(i));
+        dotsWrap.appendChild(b);
+      }
+
+      const dots = Array.from(dotsWrap.children);
+      function goTo(i) {
+        index = (i + total) % total;
+        slides.scrollTo({ left: index * slides.clientWidth, behavior: "smooth" });
+        dots.forEach((d, idx) => d.classList.toggle("active", idx === index));
+      }
+
+      document.getElementById("prevBtn").addEventListener("click", () => goTo(index - 1));
+      document.getElementById("nextBtn").addEventListener("click", () => goTo(index + 1));
+      window.addEventListener("resize", () => {
+        slides.scrollTo({ left: index * slides.clientWidth });
+      });
+    })();
+  </script>
 </body>
 </html>
