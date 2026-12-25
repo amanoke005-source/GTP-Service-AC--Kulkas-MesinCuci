@@ -3,107 +3,294 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Service AC Kelapa Gading Panggilan Rumah, Ruko &amp; Usaha | GTP Service</title>
-  <meta name="description" content="Jasa service AC Kelapa Gading panggilan untuk rumah tinggal, ruko, dan tempat usaha. Melayani cuci AC rutin, pengecekan kebocoran, freon, kulkas, dan mesin cuci." />
+  <title>Service AC Kelapa Gading | Gading Icon, Mediterania Gading, Mall of Indonesia, Green Bay &amp; Sekitarnya - GTP Service</title>
+  <meta name="description" content="GTP Service melayani cuci AC, cek kebocoran, isi freon, bongkar pasang AC, serta perbaikan kulkas dan mesin cuci di Kelapa Gading: Gading Icon, Mediterania Gading Residences, Mall of Indonesia (MOI), Green Bay/Nias, dan klaster sekitar. WA 085714696790." />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://gtp-serviceac.biz.id/service-ac-kelapa-gading/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Service AC Kelapa Gading &amp; Apartemen Sekitarnya | GTP Service" />
+  <meta property="og:description" content="Layanan panggilan AC, kulkas, dan mesin cuci untuk apartemen, rumah, dan ruko di Kelapa Gading." />
+  <meta property="og:url" content="https://gtp-serviceac.biz.id/service-ac-kelapa-gading/" />
+  <meta property="og:image" content="https://gtp-serviceac.biz.id/foto/hero-1.jpg" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "GTP Service - Kelapa Gading",
+    "url": "https://gtp-serviceac.biz.id/service-ac-kelapa-gading/",
+    "telephone": "+6285714696790",
+    "priceRange": "$$",
+    "areaServed": [
+      "Kelapa Gading, Jakarta Utara",
+      "Apartemen Gading Icon",
+      "Mediterania Gading Residences",
+      "Mall of Indonesia (MOI) Residences",
+      "Apartemen Gading Nias Residences",
+      "Apartemen Wisma Gading Permai",
+      "Apartemen Mitra Sunter / Kelapa Gading"
+    ],
+    "serviceType": [
+      "Cuci AC",
+      "Cek Kebocoran & Isi Freon AC",
+      "Bongkar Pasang AC",
+      "Service Kulkas",
+      "Service Mesin Cuci"
+    ]
+  }
+  </script>
+
   <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #111b2e;
+      --surface-2: #16233b;
+      --text: #eef4ff;
+      --muted: #b6c4dc;
+      --accent: #22b8cf;
+      --accent-2: #15aabf;
+      --wa: #25d366;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+    * { box-sizing: border-box; }
     body {
-      font-family: Arial, sans-serif;
-      line-height: 1.65;
       margin: 0;
-      color: #27272a;
-      background: #e4e4e7;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
     }
-    .container {
-      max-width: 820px;
-      margin: 20px auto;
-      padding: 28px 22px;
-      background: #f5f3ee;
-      border: 1px solid #d4d4d8;
-      border-radius: 12px;
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 18, 32, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
     }
-    h1 {
-      font-size: 1.7rem;
-      line-height: 1.3;
-      color: #18181b;
-      margin-top: 8px;
-    }
-    h2 {
-      font-size: 1.2rem;
-      color: #18181b;
-      margin-top: 24px;
-    }
-    .foto-box {
-      margin: 18px 0;
-      background: #e7e5e4;
-      border: 1px solid #d6d3d1;
+    .brand { font-weight: 700; letter-spacing: 0.2px; }
+    .nav-links { display: flex; gap: 14px; font-size: 0.92rem; color: var(--muted); flex-wrap: wrap; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 28px 18px 96px; }
+    .hero h1 { font-size: clamp(1.9rem, 4.5vw, 2.7rem); line-height: 1.15; margin: 0 0 14px; }
+    .hero p { color: var(--muted); font-size: 1.04rem; margin: 0 0 22px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 20px;
       border-radius: 10px;
-      padding: 10px;
-      text-align: center;
+      font-weight: 600;
+      border: 1px solid var(--border);
     }
-    .foto-box img {
-      max-width: 100%;
-      height: auto;
+    .btn-primary { background: var(--accent); color: #06131c; border-color: transparent; }
+    .btn-secondary { background: var(--surface); color: var(--text); }
+    .slider-box {
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      margin-bottom: 28px;
+    }
+    .slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
+    .slides::-webkit-scrollbar { display: none; }
+    .slide { min-width: 100%; scroll-snap-align: start; aspect-ratio: 16 / 10; }
+    .slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .slider-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      background: var(--surface-2);
+      gap: 10px;
+    }
+    .slider-btn {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
       border-radius: 8px;
-      display: block;
-      margin: 0 auto;
+      padding: 7px 14px;
+      cursor: pointer;
+      font-weight: 600;
     }
-    .caption {
-      font-size: 0.9rem;
-      color: #52525b;
-      margin-top: 8px;
+    .dots { display: flex; gap: 7px; flex-wrap: wrap; }
+    .dot {
+      width: 10px; height: 10px; border-radius: 999px;
+      border: 0; background: rgba(255,255,255,0.28); cursor: pointer; padding: 0;
     }
-    .cta {
-      display: inline-block;
-      margin-top: 16px;
-      padding: 12px 20px;
-      background: #0369a1;
-      color: #f8fafc;
-      text-decoration: none;
-      border-radius: 8px;
-      font-weight: bold;
+    .dot.active { background: var(--accent); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 18px;
     }
-    .nav-links {
-      margin-top: 28px;
-      padding-top: 18px;
-      border-top: 1px solid #d4d4d8;
-      font-size: 0.95rem;
+    h2 { margin: 0 0 10px; font-size: 1.32rem; }
+    h3 { margin: 14px 0 6px; font-size: 1.06rem; color: #dce8ff; }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 7px; }
+    .grid-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+    .area-item {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px;
     }
-    .nav-links a {
-      color: #0369a1;
-      margin-right: 14px;
-      display: inline-block;
-      margin-bottom: 6px;
+    .area-item strong { display: block; margin-bottom: 6px; color: #ffffff; }
+    .area-item p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .wa-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 50;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--wa);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.42);
     }
+    .wa-float svg { width: 32px; height: 32px; fill: currentColor; }
   </style>
 </head>
 <body>
-  <main class="container">
-    <p><a href="https://gtp-serviceac.biz.id/">← Kembali ke Halaman Utama GTP Service</a></p>
-    <h1>Service AC Kelapa Gading Panggilan Rumah, Ruko &amp; Usaha</h1>
+  <header class="topbar">
+    <a class="brand" href="/">GTP Service AC</a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="/">Beranda</a>
+      <a href="/service-ac-area-kemayoran/">Kemayoran</a>
+      <a href="/service-ac-ancol/">Ancol</a>
+      <a href="/service-ac-apartemen/">Apartemen</a>
+      <a href="/service-ac-area-sekitar/">Area Sekitar</a>
+    </nav>
+  </header>
 
-    <p>GTP Service melayani panggilan <strong>service AC Kelapa Gading</strong> untuk perumahan, ruko, kantor kecil, dan tempat usaha di sekitar Kelapa Gading agar AC tetap dingin, bersih, dan terawat.</p>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Service AC Kelapa Gading &amp; Apartemen Sekitar</h1>
+      <p>
+        Dari udara hangat di dekat jalur Boulevard sampai kamar apartemen yang menuntut hembusan sejuk senyap, <strong>GTP Service</strong> hadir sebagai teknisi panggilan untuk cuci AC, cek kebocoran, isi freon, bongkar pasang AC, serta perbaikan kulkas dan mesin cuci di seluruh <strong>Kelapa Gading</strong>.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#layanan-jadwal">Lihat Info Layanan &amp; Jadwal</a>
+        <a class="btn btn-secondary" href="/">Kembali ke Beranda</a>
+      </div>
+    </section>
 
-    <div class="foto-box">
-      <img src="/foto/hero-2.jpg" alt="Teknisi GTP Service melakukan perawatan AC di Kelapa Gading" onerror="this.style.display='none';" />
-      <div class="caption">Perawatan dan pengecekan unit AC oleh teknisi GTP Service.</div>
-    </div>
+    <section class="slider-box" aria-label="Galeri dokumentasi teknisi GTP Service">
+      <div class="slides" id="slides">
+        <div class="slide"><img src="../foto/hero-1.jpg" alt="Teknisi GTP Service melakukan pengecekan unit AC di Kelapa Gading" /></div>
+        <div class="slide"><img src="../foto/hero-2.jpg" alt="Perawatan dan pembersihan AC panggilan GTP Service" /></div>
+        <div class="slide"><img src="../foto/gal-1.jpg" alt="Dokumentasi servis AC unit indoor dan outdoor" /></div>
+        <div class="slide"><img src="../foto/gal-2.jpg" alt="Pengecekan tekanan freon dan kelistrikan AC" /></div>
+        <div class="slide"><img src="../foto/gal-3.jpg" alt="Pemasangan dan bongkar pasang AC rapi" /></div>
+        <div class="slide"><img src="../foto/gal-4.jpg" alt="Perawatan AC apartemen dan hunian sekitar Kelapa Gading" /></div>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" type="button" id="prevBtn">Sebelumnya</button>
+        <div class="dots" id="dots" aria-label="Pilih foto"></div>
+        <button class="slider-btn" type="button" id="nextBtn">Berikutnya</button>
+      </div>
+    </section>
 
-    <h2>Perawatan AC, Kulkas &amp; Mesin Cuci</h2>
-    <p>Layanan kami mencakup cuci AC berkala, pengecekan masalah tidak dingin atau netes air, penambahan/pengisian freon sesuai kondisi unit, serta perbaikan <strong>kulkas</strong> dan <strong>mesin cuci</strong>.</p>
+    <section class="card" id="layanan-jadwal">
+      <h2>Apartemen &amp; Titik Hunian Kelapa Gading yang Dilayani</h2>
+      <p style="color: var(--muted); margin-top: 0;">
+        Setiap tower dan komplek di Kelapa Gading punya cerita teknisnya sendiri—mulai dari jalur pembuangan yang harus bebas rembes, penempatan outdoor yang ringkas, sampai unit rumah tangga yang bekerja nyaris nonstop.
+      </p>
+      <div class="grid-areas">
+        <div class="area-item">
+          <strong>Apartemen Gading Icon</strong>
+          <p>Perawatan AC unit studio maupun keluarga dengan fokus pada kebersihan blower, pencegahan tetesan air ke dinding, dan pengecekan arus kompresor.</p>
+        </div>
+        <div class="area-item">
+          <strong>Mediterania Gading Residences</strong>
+          <p>Cuci AC berkala, pembersihan saluran drainase, deteksi kebocoran freon, serta servis kulkas dan mesin cuci untuk penghuni yang butuh jadwal rapi.</p>
+        </div>
+        <div class="area-item">
+          <strong>Mall of Indonesia (MOI) Residences</strong>
+          <p>Penanganan AC kamar, ruang tamu, hingga unit komersial/sewa jangka pendek dengan penyesuaian waktu kunjungan dan koordinasi akses gedung.</p>
+        </div>
+        <div class="area-item">
+          <strong>Apartemen Gading Nias Residences</strong>
+          <p>Solusi cepat untuk AC kurang dingin, bau lembap, atau suara berisik—cocok untuk unit hunian padat maupun kos/sewa bulanan.</p>
+        </div>
+        <div class="area-item">
+          <strong>Apartemen Wisma Gading Permai</strong>
+          <p>Pembersihan evaporator, pengecekan kapasitor dan sensor suhu, serta bongkar pasang unit saat pergantian interior atau pindah ruangan.</p>
+        </div>
+        <div class="area-item">
+          <strong>Rumah, Ruko &amp; Klaster Sekitar</strong>
+          <p>Mencakup jalur Pegangsaan Dua, Boulevard, hingga perbatasan Sunter dan Kodamar untuk servis AC split, kulkas dua pintu, dan mesin cuci.</p>
+        </div>
+      </div>
+    </section>
 
-    <h2>Jadwal Kunjungan Area Kelapa Gading</h2>
-    <p>Kirimkan jenis unit, keluhan singkat, dan patokan alamat di Kelapa Gading melalui WhatsApp untuk penjadwalan kunjungan sesuai rute terdekat.</p>
+    <section class="card">
+      <h2>Paket Perawatan &amp; Perbaikan yang Paling Sering Dibutuhkan</h2>
+      <ul>
+        <li><strong>Cuci AC &amp; Detailing Aliran Udara:</strong> Mengangkat debu membandel pada kisi indoor dan outdoor agar dingin merata dan tarikan kompresor lebih ringan.</li>
+        <li><strong>Diagnosa Kebocoran &amp; Isi Freon:</strong> Mengecek sambungan pipa, flare, dan tekanan kerja sebelum pengisian freon agar tidak tekor berulang.</li>
+        <li><strong>Bongkar Pasang &amp; Relokasi Unit:</strong> Pemindahan AC antar kamar, antar apartemen, atau pindahan rumah di Kelapa Gading dengan perapian jalur.</li>
+        <li><strong>Service Kulkas &amp; Mesin Cuci:</strong> Menangani kulkas kurang dingin, bunga es menebal, bocor air bawah, serta mesin cuci macet putar atau gagal buang air.</li>
+      </ul>
+    </section>
 
-    <a class="cta" href="https://wa.me/6285714696790?text=Halo%20GTP%20Service%2C%20saya%20butuh%20service%20AC%20di%20area%20Kelapa%20Gading." target="_blank" rel="noopener">Hubungi WhatsApp GTP Service</a>
-
-    <div class="nav-links">
-      <strong>Halaman Layanan Lainnya:</strong><br />
-      <a href="https://gtp-serviceac.biz.id/service-ac-sunter/">Service AC Sunter</a>
-      <a href="https://gtp-serviceac.biz.id/service-ac-cempaka-mas/">Service AC Cempaka Mas</a>
-      <a href="https://gtp-serviceac.biz.id/service-ac-area-sekitar/">Service AC Area Sekitar</a>
-      <a href="https://gtp-serviceac.biz.id/service-ac-apartemen/">Tukang Service AC Panggilan Apartemen</a>
-    </div>
+    <section class="card">
+      <h2>Tips Singkat Sebelum Teknisi Datang</h2>
+      <h3>Siapkan info unit sejak awal</h3>
+      <p style="color: var(--muted); margin: 0 0 10px;">Sebutkan nama apartemen (misalnya Gading Icon, Mediterania Gading, MOI, Gading Nias, atau Wisma Gading Permai), jumlah unit, dan keluhannya di WA agar estimasi waktu kerja lebih akurat.</p>
+      <h3>Perhatikan aturan gedung &amp; parkir</h3>
+      <p style="color: var(--muted); margin: 0;">Jika ada prosedur kartu akses, jam operasional teknisi, atau jalur barang khusus, infokan saat booking supaya kunjungan berjalan mulus.</p>
+    </section>
   </main>
+
+  <a class="wa-float" href="https://wa.me/6285714696790?text=Halo%20GTP%20Service%2C%20saya%20butuh%20layanan%20AC%2FKulkas%2FMesin%20Cuci%20di%20Kelapa%20Gading%20(Gading%20Icon%2FMediterania%20Gading%2FMOI%2FGading%20Nias%2FWisma%20Gading%20Permai)." target="_blank" rel="noopener" aria-label="Chat WhatsApp GTP Service">
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.51L3 29l6.69-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.56 18.42c-.32.9-1.86 1.72-2.56 1.82-.68.1-1.54.14-2.48-.16-.57-.18-1.31-.43-2.26-.84-3.98-1.72-6.58-5.74-6.78-6-.2-.26-1.62-2.16-1.62-4.12 0-1.96 1.02-2.92 1.38-3.32.36-.4.8-.5 1.06-.5h.76c.24 0 .56-.09.88.67.32.78 1.1 2.68 1.2 2.88.1.2.16.44.03.7-.13.26-.2.44-.4.68-.2.24-.42.54-.6.72-.2.2-.4.42-.17.82.22.4 1 1.65 2.14 2.67 1.47 1.31 2.71 1.72 3.11 1.92.4.2.64.16.88-.1.24-.26 1.02-1.18 1.3-1.58.28-.4.56-.34.94-.2.38.14 2.42 1.14 2.84 1.35.42.2.7.3.8.46.1.16.1.94-.22 1.84z"/>
+    </svg>
+  </a>
+
+  <script>
+    (function () {
+      const slides = document.getElementById("slides");
+      const dotsWrap = document.getElementById("dots");
+      const total = slides.children.length;
+      let index = 0;
+
+      for (let i = 0; i < total; i++) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "dot" + (i === 0 ? " active" : "");
+        b.setAttribute("aria-label", "Foto " + (i + 1));
+        b.addEventListener("click", () => goTo(i));
+        dotsWrap.appendChild(b);
+      }
+
+      const dots = Array.from(dotsWrap.children);
+      function goTo(i) {
+        index = (i + total) % total;
+        slides.scrollTo({ left: index * slides.clientWidth, behavior: "smooth" });
+        dots.forEach((d, idx) => d.classList.toggle("active", idx === index));
+      }
+
+      document.getElementById("prevBtn").addEventListener("click", () => goTo(index - 1));
+      document.getElementById("nextBtn").addEventListener("click", () => goTo(index + 1));
+      window.addEventListener("resize", () => {
+        slides.scrollTo({ left: index * slides.clientWidth });
+      });
+    })();
+  </script>
 </body>
 </html>
